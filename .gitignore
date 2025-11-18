@@ -1,0 +1,29 @@
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+*.log
+*.pid
+*.out
+*.err
+
+# Env
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Docker junk
+Dockerfile
+docker-compose.yaml
+webserver_config.py
+standalone_admin_password.txt
+
+# Secrets
+.env
+simple_auth_manager_passwords.json
+
+# Data
+datasets/
+data/

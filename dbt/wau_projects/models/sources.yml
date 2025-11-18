@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "Raw schema with session and user data"
+    database: USER_DB_BISON
+    schema: RAW
+    tables:
+      - name: user_session_channel
+        description: "User session channel source table"
+      - name: session_timestamp
+        description: "Session timestamp source table"

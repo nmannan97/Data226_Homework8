@@ -1,0 +1,8 @@
+yfinance
+pandas
+prophet
+apache-airflow-providers-snowflake
+snowflake-connector-python
+python-dotenv
+pinecone
+sentence-transformers

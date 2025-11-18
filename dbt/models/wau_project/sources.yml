@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw           # this is the source name you reference in your SQL
+    database: USER_DB_BISON   # replace with your Snowflake database
+    schema: RAW                # replace with the schema where 'events' table exists
+    tables:
+      - name: events
